@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>- Dreamw-book</title>
+    <!-- POLICES MODERNES ET ICÔNES (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        /* --- NOUVEAU STYLE CSS : SHADOW LIBRARY --- */
+        body {
+            /* 1. Tes couleurs : Dark Mode, Bleu Foncé, Noir, Vert */
+            background-color: #0b0c10; /* Noir profond */
+            color: #c5c6c7; /* Gris très clair pour le texte */
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1f2833; /* Bleu très foncé, presque noir */
+            border-bottom: 3px solid #66fcf1; /* Ligne de séparation vert turquoise */
+            padding: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Oswald', sans-serif;
+            color: #66fcf1; /* Vert Turquoise lumineux */
+            text-transform: uppercase;
+            font-size: 3.5em;
+            margin: 0;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 0px #0b0c10;
+        }
+
+        .shadow-author {
+            color: #45a29e; /* Vert plus sombre */
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        main {
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* --- SECTION : BIENVENUE ET PRÉSENTATION --- */
+        .welcome-section {
+            background-color: #1f2833;
+            border: 2px solid #66fcf1;
+            padding: 30px;
+            margin-bottom: 50px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .welcome-section h2 {
+            font-family: 'Oswald', sans-serif;
+            color: #fff;
+            text-transform: uppercase;
+        }
+
+        .welcome-section p {
+            max-width: 800px;
+            margin: 15px auto;
+            line-height: 1.6;
+        }
+
+        /* --- SECTION : LA GALERIE D'OUVRAGES (GRID) --- */
+        .gallery-title {
+            font-family: 'Oswald', sans-serif;
+            color: #66fcf1;
+            text-transform: uppercase;
+            text-align: left;
+            margin-bottom: 20px;
+            border-left: 10px solid #66fcf1;
+            padding-left: 15px;
+        }
+
+        .ouvrages-grid {
+            display: grid;
+            /* Crée des colonnes automatiques de 280px minimum */
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px; /* Espace entre les cartes */
+        }
+
+        /* --- CARTE D'OUVRAGE INDIVIDUELLE --- */
+        .ouvrage-card {
+            background-color: #1f2833;
+            border: 2px solid #45a29e;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .ouvrage-card:hover {
+            border-color: #66fcf1;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(102, 252, 241, 0.2);
+        }
+
+        /* J'utilise la couleur pour simuler une image de couverture */
+        .ouvrage-cover {
+            background-color: #0b0c10;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 2px solid #45a29e;
+        }
+
+        .ouvrage-cover::after {
+            content: '📖';
+            font-size: 5em;
+        }
+
+        .ouvrage-info {
+            padding: 20px;
+        }
+
+        .ouvrage-title {
+            font-family: 'Oswald', sans-serif;
+            color: #fff;
+            font-size: 1.4em;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .ouvrage-type {
+            color: #66fcf1;
+            font-weight: bold;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            margin: 5px 0 15px;
+        }
+
+        /* --- LE LIEN RÉDUIT, STYLE BOUTON GALERIE --- */
+        .shadow-btn {
+            display: inline-block;
+            background-color: #45a29e;
+            color: #0b0c10;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 5px;
+            transition: background-color 0.2s;
+            cursor: pointer;
+        }
+
+        .shadow-btn:hover {
+            background-color: #66fcf1;
+        }
+
+        footer {
+            background-color: #0b0c10;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            border-top: 1px solid #45a29e;
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DREAMW-BOOK</h1>
+        <p class="shadow-author">Atelier Numérique de Maboso Jonathan</p>
+    </header>
+
+    <main>
+        <!-- 1. MESSAGE DE BIENVENUE ET PRÉSENTATION -->
+        <section class="welcome-section">
+            <h2>Bienvenue dans l'Atelier-Ombre 🚪</h2>
+            <p>Ici, c'est le cœur de mon Atelier-Nuage, l'archive numérique de Jonathan. forge. Ce site est ma bibliothèque de l'ombre, une archive numérique où je publie mes analyses, mes guides et mes encyclopédies sur **tous les univers** qui me passionnent.</p>
+
+            <p>🌌 **Ici, on parle de TOUT :**</p>
+            <p>
+                📺 Dessins animés cultes (comme Avatar !) |
+                🎮 Jeux vidéo légendaires |
+                📚 Livres & Romans |
+                🔥 BD & Comics
+            </p>
+
+            <p>Chaque lien ici ouvre une porte vers un nouvel univers de connaissances. Alors, choisis ton ouvrage et explore les Archives de l'Ombre ! 📖</p>
+        </section>
+
+        <!-- 2. LA GALERIE D'OUVRAGES (GRID) -->
+        <h2 class="gallery-title">Nos Archives</h2>
+
+        <div class="ouvrages-grid">
+
+            <!-- OUVRAGE 1 : L'ENCYCLOPÉDIE AVATAR -->
+            <div class="ouvrage-card">
+                <div class="ouvrage-cover">
+                    <!-- Tu pourras mettre une vraie image ici plus tard -->
+                </div>
+                <div class="ouvrage-info">
+                    <h3 class="ouvrage-title">Avatar Aang</h3>
+                    <p class="ouvrage-type">Encyclopédie Textuelle</p>
+                    <!-- MEC, C'EST ICI LE LIEN RÉDUIT ET STYLÉ -->
+                    <a href="oeuvre.html" class="shadow-btn">Lire l'Ouvrage</a>
+                </div>
+            </div>
+
+            <!-- OUVRAGE FUTURE 2 (Vide pour l'instant, mais prêt !) -->
+            <div class="ouvrage-card" style="opacity: 0.3;">
+                <div class="ouvrage-cover"></div>
+                <div class="ouvrage-info">
+                    <h3 class="ouvrage-title">Future BD</h3>
+                    <p class="ouvrage-type">Bande Dessinée</p>
+                    <a href="#" class="shadow-btn">À Venir</a>
+                </div>
+            </div>
+
+            <!-- Tu peux ajouter d'autres ouvrages en copiant le code d'une carte -->
+
+        </div>
+
+    </main>
+
+    <footer>Dreamw-book © 2026 - Propulsé par GitHub Pages</footer>
+
+</body>
+</html>
